@@ -116,6 +116,9 @@ const Page = () => {
   const iconColor = useColorModeValue('text.muted', 'text.muted')
   const iconHoverColor = useColorModeValue('brand.DEFAULT', 'brand.muted')
   const photoBorderColor = useColorModeValue('border.photo', 'border.photo')
+  const jobMarketBg = useColorModeValue('blue.50', 'blue.900')
+  const jobMarketTextColor = useColorModeValue('blue.900', 'blue.100')
+  const jobMarketBorderColor = useColorModeValue('blue.200', 'blue.700')
 
   return (
     <Layout canonicalPath="/">
@@ -147,12 +150,21 @@ const Page = () => {
             I design things that help people make sense of data and AI, and I care a lot that they work for everyone.
             </Text>
             <Text fontSize="sm" color={heroTextColor}>
-              <Badge colorScheme="blue" mr={2}>AFB Research Fellow</Badge>
-              PhD candidate at UIUC · mixed-methods HCI researcher
+              PhD Candidate at UIUC | Mixed-Methods Human-Centered AI Researcher
             </Text>
-            <Text fontSize="sm" color={heroTextColor} maxW="34rem">
-              {AVAILABILITY}
-            </Text>
+            <Badge
+              colorScheme="green"
+              borderRadius="full"
+              px={{ base: 3, md: 4 }}
+              py={2}
+              fontSize={{ base: 'xs', md: 'sm' }}
+              fontWeight="semibold"
+              textAlign="center"
+              whiteSpace="normal"
+              textTransform="none"
+            >
+              Available for Summer 2027 internships
+            </Badge>
             <HStack spacing={5} pt={1} role="list" aria-label="Profile and resume links">
               {profileLinks.map(({ href, label, icon, external }) => (
                 <Link
@@ -179,7 +191,7 @@ const Page = () => {
 
         <Section delay={0.1} inView>
           <Paragraph>
-            I co-design with blind and low-vision (BLV) communities to build and evaluate the
+            I am a fifth-year PhD candidate in Computer Science at the University of Illinois Urbana-Champaign, where I am advised by <Link as={NextLink} href="http://jooyoungseo.me/">Dr. JooYoung Seo</Link> in the <Link as={NextLink} href="https://xability.illinois.edu/">(x)Ability Design Lab</Link>. I co-design with blind and low-vision (BLV) communities to build and evaluate the
             tools people rely on to make sense of data, and increasingly, AI. I turn messy,
             real-world context into things people can <i>actually</i> use: accessible
             data visualization systems, design guidelines, and empirical evidence that shape how
@@ -203,6 +215,18 @@ const Page = () => {
             Outside research: cats, cooking, and too many parentheticals — more on{' '}
             <Link as={NextLink} href="/life">Life</Link>.
           </Paragraph>
+          <Box
+            bg={jobMarketBg}
+            color={jobMarketTextColor}
+            p={4}
+            borderRadius="md"
+            border="1px solid"
+            borderColor={jobMarketBorderColor}
+          >
+            <i>
+              I will be on the job market during the 2027-2028 academic year, and am especially interersted in <b>industry research and development opportunities</b>. Please <Link as={NextLink} href="mailto:omark807@gmail.com">reach out</Link> to me if you know of any opportunities or think I could be a strong fit for your team!
+            </i>
+          </Box>
         </Section>
 
         <Section delay={0.15}>

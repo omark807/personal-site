@@ -8,6 +8,7 @@ import {
   HStack,
   Icon,
   Image,
+  Badge,
   useColorModeValue,
 } from '@chakra-ui/react'
 import { FaGithub, FaLinkedin, FaFileAlt, FaFilePdf } from 'react-icons/fa'
@@ -145,12 +146,13 @@ const Page = () => {
             <Text fontSize="lg" fontWeight="medium" maxW="32rem">
             I design things that help people make sense of data and AI, and I care a lot that they work for everyone.
             </Text>
-            {/* <Text fontSize="sm" color={heroTextColor}>
+            <Text fontSize="sm" color={heroTextColor}>
+              <Badge colorScheme="blue" mr={2}>AFB Research Fellow</Badge>
               PhD candidate at UIUC · mixed-methods HCI researcher
-            </Text> */}
-            {/* <Text fontSize="sm" color={heroTextColor} maxW="34rem">
+            </Text>
+            <Text fontSize="sm" color={heroTextColor} maxW="34rem">
               {AVAILABILITY}
-            </Text> */}
+            </Text>
             <HStack spacing={5} pt={1} role="list" aria-label="Profile and resume links">
               {profileLinks.map(({ href, label, icon, external }) => (
                 <Link

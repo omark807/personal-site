@@ -224,7 +224,7 @@ const Page = () => {
             borderColor={jobMarketBorderColor}
           >
             <i>
-              I will be on the job market during the 2027-2028 academic year, and am especially interersted in <b>industry research and development opportunities</b>. Please <Link as={NextLink} href="mailto:omark807@gmail.com">reach out</Link> to me if you know of any opportunities or think I could be a strong fit for your team!
+              I will be on the job market during the 2027-2028 academic year, and am especially interested in <b>industry research and development opportunities</b>. Please <Link as={NextLink} href="mailto:omark807@gmail.com">reach out</Link> to me if you know of any opportunities or think I could be a strong fit for your team!
             </i>
           </Box>
         </Section>

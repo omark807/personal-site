@@ -197,7 +197,7 @@ const Page = () => {
             Most of my work starts with a messy, real-world problem and ends with something people can <i>actually</i> use: accessible data visualization systems, design guidelines, and the evidence product teams need to build things right. It shows up at venues like CHI and ASSETS (more on my <Link as={NextLink} href="/research">Research</Link> page).
           </Paragraph>
           <Paragraph>
-            I am also a Research Fellow at the <Link href="https://afb.org/">American Foundation for the Blind (AFB)</Link>, where I work with researchers and policy experts on how people with disabilities use AI. That work goes out as public reports, like <Link href="https://afb.org/research-and-initiatives/ai-series/working-machine">this one on AI in hiring and the workplace</Link>, written for the people who make decisions about these tools. I have also spent time in industry at Apple, Fable, and Viasat (more on <Link as={NextLink} href="/experience">Experience</Link>).
+            I am also a Research Fellow at the <Link href="https://afb.org/">American Foundation for the Blind (AFB)</Link>, where I work with researchers and policy experts on how people with disabilities use AI. That work goes out as public reports, like <Link href="https://afb.org/research-and-initiatives/ai-series/working-machine">this one on AI in hiring and the workplace</Link>, written for the people who make decisions about these tools.
           </Paragraph>
           <Box
             bg={jobMarketBg}

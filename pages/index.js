@@ -191,29 +191,13 @@ const Page = () => {
 
         <Section delay={0.1} inView>
           <Paragraph>
-            I am a fifth-year PhD candidate in Computer Science at the University of Illinois Urbana-Champaign, where I am advised by <Link as={NextLink} href="http://jooyoungseo.me/">Dr. JooYoung Seo</Link> in the <Link as={NextLink} href="https://xability.illinois.edu/">(x)Ability Design Lab</Link>. I co-design with blind and low-vision (BLV) communities to build and evaluate the
-            tools people rely on to make sense of data, and increasingly, AI. I turn messy,
-            real-world context into things people can <i>actually</i> use: accessible
-            data visualization systems, design guidelines, and empirical evidence that shape how
-            products get built. My work shows up at venues like CHI and ASSETS (more on my{' '}
-            <Link as={NextLink} href="/research">Research</Link> page). 
+            I am a fifth-year PhD candidate in Computer Science at the University of Illinois Urbana-Champaign, advised by <Link href="http://jooyoungseo.me/">Dr. JooYoung Seo</Link> in the <Link href="https://xabilitylab.ischool.illinois.edu/">(x)Ability Design Lab</Link>. I co-design with blind and low-vision (BLV) communities to build and evaluate the tools people rely on to make sense of data and, increasingly, AI.
           </Paragraph>
-          {/* <List spacing={2} mt={2} aria-label="Highlights">
-            {PROOF_POINTS.map((point) => (
-              <ListItem key={point} display="flex" alignItems="flex-start">
-                <ListIcon
-                  as={CheckCircleIcon}
-                  color={iconHoverColor}
-                  mt={1}
-                  aria-hidden="true"
-                />
-                <Text as="span">{point}</Text>
-              </ListItem>
-            ))}
-          </List> */}
           <Paragraph>
-            Outside research: cats, cooking, and too many parentheticals — more on{' '}
-            <Link as={NextLink} href="/life">Life</Link>.
+            Most of my work starts with a messy, real-world problem and ends with something people can <i>actually</i> use: accessible data visualization systems, design guidelines, and the evidence product teams need to build things right. It shows up at venues like CHI and ASSETS (more on my <Link as={NextLink} href="/research">Research</Link> page).
+          </Paragraph>
+          <Paragraph>
+            I am also a Research Fellow at the <Link href="https://afb.org/">American Foundation for the Blind (AFB)</Link>, where I work with researchers and policy experts on how people with disabilities use AI. That work goes out as public reports, like <Link href="https://afb.org/research-and-initiatives/ai-series/working-machine">this one on AI in hiring and the workplace</Link>, written for the people who make decisions about these tools. I have also spent time in industry at Apple, Fable, and Viasat (more on <Link as={NextLink} href="/experience">Experience</Link>).
           </Paragraph>
           <Box
             bg={jobMarketBg}
@@ -224,7 +208,7 @@ const Page = () => {
             borderColor={jobMarketBorderColor}
           >
             <i>
-              I will be on the job market during the 2027-2028 academic year, and am especially interested in <b>industry research and development opportunities</b>. Please <Link as={NextLink} href="mailto:omark807@gmail.com">reach out</Link> to me if you know of any opportunities or think I could be a strong fit for your team!
+              I will be on the job market during the 2027-2028 academic year, and am especially interested in <b>industry research and development opportunities</b>. Please <Link href={SOCIAL_LINKS.email}>reach out</Link> to me if you know of any opportunities or think I could be a strong fit for your team!
             </i>
           </Box>
         </Section>

@@ -31,12 +31,26 @@ const sections = [
 ]
 
 const professionalExperience = [
+    {
+    period: '11/2026 – Present',
+    title: 'Research Fellow',
+    org: 'American Foundation for the Blind (AFB) · Remote',
+    summary:
+      'Co-designing a national mixed-methods study on how workplace AI policies affect workers with disabilities',
+    link: '/news',
+  },
   {
-    period: '06/2026 – Present',
+    period: '06/2026 – 09/2026',
     title: 'Research Scientist Intern',
     org: 'Infosys · Center for Autonomous Machines · Remote',
-    summary:
-      'Conducting mixed-methods research on last-mile delivery robots — who their signals and cues actually work for, and who they leave behind.',
+        details: [
+      {
+        items: [
+          'Conducting mixed-methods research on last-mile delivery robots — who their signals and cues actually work for, and who they leave behind.',
+          'First author on a technical paper with the Infosys Center for Autonomous Machines, under submission; provides targeted recommendations for inclusive LMDR design, accepted to HRI 2027.',
+        ],
+      },
+    ],
     link: '/news',
   },
   {
@@ -53,7 +67,7 @@ const professionalExperience = [
     ],
   },
   {
-    period: '09/2025 – Present',
+    period: '09/2025 – 11/2026',
     title: 'Researcher (Volunteer)',
     org: 'American Foundation for the Blind · Remote',
     details: [
